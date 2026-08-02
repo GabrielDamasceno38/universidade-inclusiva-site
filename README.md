@@ -1,7 +1,4 @@
-<div align="center">
-  <img src="preview/logo-universidade-inclusiva.png" alt="Universidade Inclusiva logo" width="150">
-
-  # Universidade Inclusiva
+# Universidade Inclusiva
 
   **A responsive and accessible guidance platform for UFPR students.**
 
