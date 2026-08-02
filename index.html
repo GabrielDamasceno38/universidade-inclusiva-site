@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Universidade Inclusiva | Dúvidas sobre a UFPR</title>
+  <meta name="description" content="Central acessível de orientação para estudantes da UFPR." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .preview-icon{width:1.35em;height:1.35em;display:inline-grid;place-items:center;font-weight:900}
+    .header-logo{width:78px;height:58px;object-fit:contain;margin-right:.45rem}
+    .hero-logo{width:180px;height:auto}
+    .about-reference{position:relative;z-index:1;width:235px;border-radius:18px;box-shadow:var(--shadow-md);transform:rotate(3deg)}
+    .faq-item .faq-answer{display:none}.faq-item.open .faq-answer{display:block}.faq-item.open .chevron{transform:rotate(225deg);margin-top:.45rem}
+    .faq-item summary{user-select:none}.faq-item summary::marker{display:none}
+    .topic-card,.featured-card{font-family:inherit}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Universidade Inclusiva — página inicial">
+        <img class="header-logo" src="logo-universidade-inclusiva.png" alt="Universidade Inclusiva — Um novo olhar" />
+        <span class="brand-copy"><strong>Universidade</strong><span>Inclusiva</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#temas">Temas</a><a href="#duvidas">Dúvidas</a><a href="#sobre">Sobre</a>
+        <a href="https://www.instagram.com/universidade_inclusiva/" target="_blank" rel="noreferrer">Instagram ↗</a>
+      </nav>
+      <div class="header-actions">
+        <button class="accessibility-trigger" id="accessibility-trigger" type="button"><span class="preview-icon">Aa</span><span>Acessibilidade</span></button>
+        <button class="menu-trigger" id="menu-trigger" type="button" aria-label="Abrir menu"><span class="preview-icon">☰</span></button>
+      </div>
+    </div>
+    <div id="accessibility-panel" class="accessibility-panel" hidden>
+      <div class="container accessibility-inner">
+        <div><strong>Tamanho do texto</strong><div class="segmented-control"><button data-scale="normal">A</button><button data-scale="large">A+</button><button data-scale="xlarge">A++</button></div></div>
+        <label class="contrast-switch"><input id="contrast" type="checkbox" /><span aria-hidden="true"></span>Alto contraste</label>
+        <button type="button" class="text-button" id="restore">Restaurar padrão</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="inicio" class="hero">
+      <div class="shape shape-one" aria-hidden="true"></div><div class="shape shape-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span></span> Informação universitária sem complicação</span>
+          <h1>Encontre respostas para viver melhor a <em>UFPR</em>.</h1>
+          <p>Uma central acolhedora e acessível para entender bolsas, RU, estágios, pesquisa, trancamento, eventos e outros caminhos da vida universitária.</p>
+          <form class="hero-search" id="search-form" role="search">
+            <span class="preview-icon">⌕</span><label class="sr-only" for="main-search">Pesquisar uma dúvida</label>
+            <input id="main-search" placeholder="Digite sua dúvida: RU, estágio, bolsa..." autocomplete="off" />
+            <kbd>Ctrl K</kbd><button type="submit">Buscar</button>
+          </form>
+          <div class="popular-tags"><span>Mais buscados:</span><button data-query="Trancamento">Trancamento</button><button data-query="Bolsa permanência">Bolsa permanência</button><button data-query="Estágio">Estágio</button><button data-query="RU">RU</button></div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="hero-card hero-card-main"><img class="hero-logo" src="logo-universidade-inclusiva.png" alt="Logotipo Universidade Inclusiva" /><strong>Um novo olhar para a universidade</strong><p>Informação organizada, linguagem clara e acesso para todas as pessoas.</p></div>
+          <div class="floating-card card-like"><span class="preview-icon">♡</span><span>acolha</span></div>
+          <div class="floating-card card-share"><span class="preview-icon">✦</span><span>descubra</span></div>
+          <div class="floating-card card-save"><span class="preview-icon">▣</span><span>aprenda</span></div>
+        </div>
+      </div>
+      <div class="container hero-stats"><div><strong id="stat-categories">12</strong><span>temas essenciais</span></div><div><strong id="stat-faqs">108</strong><span>perguntas respondidas</span></div><div><strong>Busca</strong><span>por palavra-chave</span></div><div><strong>Acesso</strong><span>no celular e computador</span></div></div>
+    </section>
+
+    <section id="temas" class="section topics-section"><div class="container"><div class="section-heading split-heading"><div><span class="eyebrow eyebrow-small"><span></span> Explore por assunto</span><h2>Por onde você quer começar?</h2></div><p>Escolha um tema e veja respostas diretas, procedimentos e alertas importantes.</p></div><div class="topic-grid" id="topic-grid"></div></div></section>
+
+    <section class="section featured-section"><div class="container"><div class="section-heading"><span class="eyebrow eyebrow-small"><span></span> Atalhos</span><h2>Dúvidas que ajudam muita gente</h2></div><div class="featured-grid" id="featured-grid"></div></div></section>
+
+    <section id="duvidas" class="section faq-section"><div class="container"><div class="faq-layout">
+      <aside class="category-sidebar" id="category-sidebar" aria-label="Filtrar por tema"></aside>
+      <div class="faq-content"><div class="faq-topbar"><div><span class="eyebrow eyebrow-small"><span></span> Central de dúvidas</span><h2 id="faq-title">Todas as respostas</h2><p id="result-summary">Pesquise ou abra uma pergunta abaixo.</p></div><div class="compact-search"><span class="preview-icon">⌕</span><input id="compact-search" aria-label="Filtrar perguntas" placeholder="Filtrar perguntas" /><button type="button" id="clear-search" aria-label="Limpar pesquisa">×</button></div></div><div class="accordion-list" id="faq-list"></div></div>
+    </div></div></section>
+
+    <section id="sobre" class="section about-section"><div class="container about-grid"><div class="about-visual"><img class="about-reference" src="identidade-visual-referencia.png" alt="Identidade visual do projeto Universidade Inclusiva" /><div class="about-badge"><strong>Inclusão começa</strong><span>com informação acessível.</span></div></div><div class="about-copy"><span class="eyebrow eyebrow-small"><span></span> Sobre o projeto</span><h2>Um espaço pensado para acolher, orientar e incluir.</h2><p>O Universidade Inclusiva reúne orientações sobre a vida acadêmica na UFPR em uma experiência simples para celular e computador. As respostas são organizadas por tema, com linguagem direta e passos práticos quando necessário.</p><ul><li>✓ Linguagem direta e estrutura por perguntas</li><li>✓ Navegação por teclado e foco visível</li><li>✓ Controle de fonte e alto contraste</li><li>✓ Layout responsivo para telas pequenas e grandes</li></ul><a class="primary-link" href="https://www.instagram.com/universidade_inclusiva/" target="_blank" rel="noreferrer">Acompanhar no Instagram ↗</a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="logo-universidade-inclusiva.png" alt="Universidade Inclusiva" /><p>Informação clara para viver melhor a universidade.</p></div><div><strong>Navegação</strong><a href="#temas">Temas</a><a href="#duvidas">Dúvidas</a><a href="#sobre">Sobre</a></div><div><strong>Conteúdo</strong><span>12 temas</span><span>108 respostas</span><span>Busca rápida por assunto</span></div><div><strong>Projeto</strong><a href="https://www.instagram.com/universidade_inclusiva/" target="_blank">Instagram ↗</a><span>Universidade Inclusiva</span></div></div><div class="container footer-bottom"><span>Universidade Inclusiva — Um novo olhar</span><span>Prazos, valores e editais podem ser atualizados pela UFPR.</span></div></footer>
+  <script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

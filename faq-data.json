@@ -1,0 +1,1282 @@
+{
+  "meta": {
+    "title": "Universidade Inclusiva",
+    "subtitle": "Informação clara para viver melhor a universidade",
+    "contentVersion": "1.1.0"
+  },
+  "categories": [
+    {
+      "id": "conhecendo-ufpr",
+      "name": "Conhecendo a UFPR",
+      "shortDescription": "Entenda a universidade, seus campi e seus três pilares.",
+      "icon": "university",
+      "accent": "purple",
+      "faqs": [
+        {
+          "id": "o-que-e-ufpr",
+          "question": "O que é a UFPR?",
+          "answer": "A Universidade Federal do Paraná é uma universidade pública e gratuita, fundada em 19 de dezembro de 1912, inicialmente como Universidade do Paraná. Possui campi em Curitiba, Matinhos, Pontal do Paraná, Jandaia do Sul, Palotina e Toledo e atua em ensino, pesquisa e extensão.",
+          "attention": "Informações institucionais e unidades podem ser atualizadas pela universidade.",
+          "keywords": [
+            "universidade",
+            "campus",
+            "gratuita",
+            "publica"
+          ]
+        },
+        {
+          "id": "pilares-ufpr",
+          "question": "Quais são os três pilares da UFPR?",
+          "answer": "Os três pilares da UFPR são Ensino, Pesquisa e Extensão. As atividades acadêmicas realizadas pelos estudantes normalmente se relacionam a um ou mais desses pilares.",
+          "keywords": [
+            "ensino",
+            "pesquisa",
+            "extensao",
+            "pilares"
+          ]
+        },
+        {
+          "id": "onde-ha-campus",
+          "question": "Em quais cidades a UFPR possui campi?",
+          "answer": "A UFPR possui campi em Curitiba, Matinhos, Pontal do Paraná, Jandaia do Sul, Palotina e Toledo.",
+          "keywords": [
+            "campi",
+            "cidades",
+            "curitiba",
+            "matinhos",
+            "palotina",
+            "toledo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restaurante-universitario",
+      "name": "Restaurante Universitário",
+      "shortDescription": "Acesso, preços, cardápios, alimentação vegana, horários e unidades.",
+      "icon": "utensils",
+      "accent": "orange",
+      "faqs": [
+        {
+          "id": "quem-pode-usar-ru",
+          "question": "Quem pode utilizar o Restaurante Universitário?",
+          "answer": "Podem utilizar o RU estudantes regularmente matriculados, professores, técnicos administrativos e intercambistas regularmente vinculados à UFPR. O restaurante é subsidiado pela universidade.",
+          "keywords": [
+            "ru",
+            "quem pode",
+            "estudante",
+            "servidor"
+          ]
+        },
+        {
+          "id": "quem-nao-paga-ru",
+          "question": "Quem pode obter gratuidade no RU?",
+          "answer": "Estudantes contemplados por programas de assistência estudantil podem obter isenção total ou auxílio alimentação, conforme o edital e a análise socioeconômica realizada pela UFPR.",
+          "steps": [
+            "Acompanhar os editais da assistência estudantil.",
+            "Participar da avaliação socioeconômica.",
+            "Apresentar comprovantes de renda, documentos familiares e demais documentos exigidos.",
+            "Consultar o resultado e as orientações do benefício."
+          ],
+          "attention": "Ser estudante da UFPR não garante gratuidade automática.",
+          "keywords": [
+            "gratuidade",
+            "isencao",
+            "assistencia",
+            "prae",
+            "p4e"
+          ]
+        },
+        {
+          "id": "cardapio-ru",
+          "question": "Onde consultar o cardápio do RU?",
+          "answer": "O cardápio oficial é divulgado semanalmente no portal do Restaurante Universitário e organizado por unidade, como RU Central, Centro Politécnico, Jardim Botânico, Agrárias e unidades do interior.",
+          "attention": "O cardápio e o funcionamento podem mudar semanalmente; confirme no canal oficial.",
+          "keywords": [
+            "cardapio",
+            "comida",
+            "semana"
+          ]
+        },
+        {
+          "id": "ru-tem-comida-vegana",
+          "question": "O RU oferece comida vegana?",
+          "answer": "Sim. A UFPR oferece opção vegana para pratos que normalmente contêm ingredientes de origem animal. Em geral, há proteína vegetal, arroz, feijão, saladas e outras preparações veganas.",
+          "keywords": [
+            "vegana",
+            "vegetariana",
+            "alimentacao"
+          ]
+        },
+        {
+          "id": "o-que-e-servido-ru",
+          "question": "O que costuma ser servido no RU?",
+          "answer": "No café da manhã, geralmente são oferecidos café, leite, chá, pão e fruta ou acompanhamento. No almoço e no jantar, costumam ser servidos arroz, feijão, saladas, guarnição, carne ou opção vegetariana/vegana e sobremesa.",
+          "attention": "O cardápio varia por dia e por unidade.",
+          "keywords": [
+            "cafe",
+            "almoco",
+            "jantar",
+            "refeicao"
+          ]
+        },
+        {
+          "id": "horarios-ru",
+          "question": "Quais são os horários do RU?",
+          "answer": "No RU Central, os horários habituais são: café da manhã das 6h45 às 8h, almoço das 11h às 13h30 e jantar das 17h30 às 19h30. As demais unidades possuem horários próprios.",
+          "attention": "Os horários podem mudar em fins de semana, feriados, recessos e períodos especiais. Consulte a programação atualizada da unidade antes de se deslocar.",
+          "keywords": [
+            "horario",
+            "central",
+            "politecnico",
+            "agrarias"
+          ]
+        },
+        {
+          "id": "onde-ficam-rus",
+          "question": "Onde ficam os principais RUs de Curitiba?",
+          "answer": "O RU Central fica próximo à Reitoria, entre as ruas General Carneiro e Amintas de Barros. O RU Centro Politécnico fica ao lado do Centro de Convivência do campus. O RU Jardim Botânico fica no campus Jardim Botânico e o RU Agrárias no campus de Ciências Agrárias.",
+          "keywords": [
+            "localizacao",
+            "endereco",
+            "central",
+            "jardim botanico"
+          ]
+        },
+        {
+          "id": "valores-ru",
+          "question": "Quais são os valores do RU para estudantes?",
+          "answer": "Para estudante regular, o café da manhã custa R$ 0,50 e o almoço ou jantar custa R$ 1,30.",
+          "attention": "Os preços podem ser atualizados. Consulte os valores vigentes nos canais do Restaurante Universitário.",
+          "keywords": [
+            "preco",
+            "valor",
+            "cafe",
+            "almoco",
+            "jantar"
+          ]
+        },
+        {
+          "id": "acesso-ru",
+          "question": "Como é feito o acesso ao RU?",
+          "answer": "O acesso é feito pelo CPF e pela identificação no sistema da universidade. Quem possui foto cadastrada no SIGA pode ser identificado diretamente; sem foto, pode ser necessário apresentar um documento oficial com foto.",
+          "keywords": [
+            "cpf",
+            "siga",
+            "entrada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobilidade-academica",
+      "name": "Mobilidade Acadêmica",
+      "shortDescription": "Estude temporariamente em outra universidade no Brasil ou no exterior.",
+      "icon": "plane",
+      "accent": "teal",
+      "faqs": [
+        {
+          "id": "o-que-e-mobilidade",
+          "question": "O que é mobilidade acadêmica?",
+          "answer": "É a possibilidade de estudar temporariamente em outra universidade. A mobilidade nacional permite cursar disciplinas em outra universidade federal por um ou dois semestres; a internacional pode permitir estudos em instituições estrangeiras conveniadas por seis a doze meses.",
+          "keywords": [
+            "intercambio",
+            "mobilidade",
+            "nacional",
+            "internacional"
+          ]
+        },
+        {
+          "id": "quem-pode-mobilidade",
+          "question": "Quem pode participar da mobilidade?",
+          "answer": "Podem participar estudantes regularmente matriculados que cumpram os requisitos do edital. Em geral, é necessário manter vínculo ativo, estar em curso presencial de graduação, ter cursado o tempo mínimo exigido e apresentar desempenho acadêmico adequado.",
+          "keywords": [
+            "requisitos",
+            "matricula",
+            "edital"
+          ]
+        },
+        {
+          "id": "requisitos-mobilidade",
+          "question": "Quais são os requisitos acadêmicos para participar?",
+          "answer": "Podem ser considerados IRA igual ou superior a 0,6000, quantidade de reprovações, percentual já integralizado do curso e tempo mínimo cursado. Na mobilidade internacional, também pode ser exigida proficiência no idioma, muitas vezes em nível B1 ou superior.",
+          "attention": "Os critérios mudam conforme o edital. Verifique sempre os requisitos da seleção em que pretende se inscrever.",
+          "keywords": [
+            "ira",
+            "reprovacao",
+            "b1",
+            "idioma",
+            "proficiência"
+          ]
+        },
+        {
+          "id": "quem-nao-pode-mobilidade",
+          "question": "Quem normalmente não pode participar?",
+          "answer": "Normalmente não podem participar estudantes com matrícula trancada ou que já estejam em intercâmbio no momento da inscrição. Alguns editais também podem restringir a participação de estudantes vinculados a modalidades específicas, como Duplo Diploma ou PEC-G.",
+          "keywords": [
+            "trancado",
+            "nao pode",
+            "pec-g"
+          ]
+        },
+        {
+          "id": "mobilidade-tem-bolsa",
+          "question": "A mobilidade acadêmica sempre tem bolsa?",
+          "answer": "Não. Existem editais com bolsa parcial, auxílio para passagem ou moradia e também oportunidades sem qualquer auxílio financeiro. É necessário verificar o edital da oportunidade desejada.",
+          "keywords": [
+            "bolsa",
+            "passagem",
+            "moradia",
+            "auxilio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iniciacao-cientifica",
+      "name": "Iniciação Científica",
+      "shortDescription": "Pesquisa orientada, bolsas, atividades, duração e benefícios acadêmicos.",
+      "icon": "flask",
+      "accent": "purple",
+      "faqs": [
+        {
+          "id": "o-que-e-ic",
+          "question": "O que é Iniciação Científica?",
+          "answer": "É um programa em que o estudante de graduação participa de uma pesquisa orientada por um professor da UFPR, ajudando a produzir conhecimento novo sobre determinado tema.",
+          "keywords": [
+            "ic",
+            "pesquisa",
+            "professor",
+            "orientador"
+          ]
+        },
+        {
+          "id": "atividades-ic",
+          "question": "Que atividades um estudante de IC pode realizar?",
+          "answer": "Entre as atividades mais comuns estão ler artigos científicos, produzir resumos, aplicar questionários, organizar dados, participar de reuniões, escrever relatórios e apresentar trabalhos em eventos.",
+          "keywords": [
+            "artigos",
+            "questionario",
+            "dados",
+            "relatorio",
+            "evento"
+          ]
+        },
+        {
+          "id": "ic-tem-bolsa",
+          "question": "Toda Iniciação Científica é remunerada?",
+          "answer": "Não. Há IC com bolsa, financiada por instituições como CNPq, Fundação Araucária ou UFPR, e também IC voluntária, com atividades semelhantes, mas sem remuneração.",
+          "keywords": [
+            "bolsa",
+            "voluntaria",
+            "cnpq",
+            "fundacao araucaria"
+          ]
+        },
+        {
+          "id": "quem-pode-ic",
+          "question": "Quem pode participar de Iniciação Científica?",
+          "answer": "Praticamente qualquer estudante de graduação da UFPR pode participar. É importante ter interesse no tema, disponibilidade de horário e disposição para estudar e pesquisar.",
+          "keywords": [
+            "quem pode",
+            "graduacao",
+            "interesse"
+          ]
+        },
+        {
+          "id": "como-entrar-ic",
+          "question": "Como entrar em uma Iniciação Científica?",
+          "answer": "As três formas mais comuns apresentadas são conversar diretamente com um professor, participar de um grupo de pesquisa ou acompanhar editais e seleções de vagas.",
+          "steps": [
+            "Identifique um tema de interesse.",
+            "Pesquise professores e grupos que atuem no tema.",
+            "Entre em contato de forma objetiva e respeitosa.",
+            "Acompanhe editais e seleções divulgados pelos setores."
+          ],
+          "keywords": [
+            "como entrar",
+            "grupo de pesquisa",
+            "edital",
+            "professor"
+          ]
+        },
+        {
+          "id": "duracao-ic",
+          "question": "Quanto tempo dura uma IC?",
+          "answer": "Uma Iniciação Científica normalmente dura 12 meses e pode ser renovada.",
+          "attention": "A duração efetiva depende do projeto, do plano de trabalho e do edital.",
+          "keywords": [
+            "duracao",
+            "12 meses",
+            "renovacao"
+          ]
+        },
+        {
+          "id": "beneficios-ic",
+          "question": "O que o estudante ganha com a IC?",
+          "answer": "A Iniciação Científica fortalece o currículo e oferece experiência em pesquisa, leitura acadêmica, escrita de artigos, apresentação de trabalhos e elaboração de relatórios. Essa vivência também pode contribuir em seleções de bolsas, mestrado, doutorado e atividades complementares.",
+          "keywords": [
+            "curriculo",
+            "mestrado",
+            "doutorado",
+            "experiencia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celin",
+      "name": "CELIN e Idiomas",
+      "shortDescription": "Cursos, idiomas, valores, certificados, nivelamento e intercâmbio.",
+      "icon": "languages",
+      "accent": "yellow",
+      "faqs": [
+        {
+          "id": "o-que-e-celin",
+          "question": "O que é o CELIN?",
+          "answer": "O Centro de Línguas e Interculturalidade é a escola de idiomas ligada à UFPR. Oferece cursos para estudantes da universidade, servidores e comunidade externa.",
+          "keywords": [
+            "celin",
+            "idiomas",
+            "curso"
+          ]
+        },
+        {
+          "id": "idiomas-celin",
+          "question": "Quais idiomas podem ser oferecidos?",
+          "answer": "A oferta pode incluir inglês, espanhol, francês, alemão, italiano, japonês, polonês, grego moderno, mandarim, português para estrangeiros e Libras em programas específicos.",
+          "attention": "Os idiomas e as turmas disponíveis variam conforme o período de inscrições.",
+          "keywords": [
+            "ingles",
+            "espanhol",
+            "frances",
+            "alemao",
+            "libras"
+          ]
+        },
+        {
+          "id": "celin-gratuito",
+          "question": "O CELIN é gratuito para estudantes da UFPR?",
+          "answer": "Não necessariamente. Os cursos costumam ser pagos, embora possam ter valores inferiores aos de escolas particulares. Alguns editais podem oferecer bolsas ou descontos específicos.",
+          "keywords": [
+            "gratis",
+            "gratuito",
+            "pagamento",
+            "desconto"
+          ]
+        },
+        {
+          "id": "certificado-celin",
+          "question": "Os cursos do CELIN dão certificado?",
+          "answer": "Sim. Ao concluir o curso e cumprir os requisitos de frequência e aproveitamento, o estudante recebe certificado, que pode ser usado no currículo, em atividades formativas e em processos seletivos.",
+          "keywords": [
+            "certificado",
+            "atividades formativas",
+            "curriculo"
+          ]
+        },
+        {
+          "id": "celin-intercambio",
+          "question": "O CELIN ajuda quem pretende fazer intercâmbio?",
+          "answer": "Sim. O estudo de idiomas pode ajudar em processos de mobilidade acadêmica, intercâmbio internacional, mestrado e doutorado, especialmente quando há exigência de proficiência.",
+          "keywords": [
+            "intercambio",
+            "proficiência",
+            "mestrado"
+          ]
+        },
+        {
+          "id": "matricula-celin",
+          "question": "Como costuma funcionar a matrícula?",
+          "answer": "Em geral, o estudante faz cadastro, escolhe o idioma, realiza o pagamento, faz teste de nivelamento quando necessário e é matriculado em uma turma.",
+          "keywords": [
+            "matricula",
+            "cadastro",
+            "nivelamento"
+          ]
+        },
+        {
+          "id": "teste-nivelamento",
+          "question": "O que é o teste de nivelamento?",
+          "answer": "É uma avaliação usada quando o estudante já possui conhecimento no idioma e não precisa começar no nível básico. O resultado pode indicar uma turma mais avançada.",
+          "keywords": [
+            "teste",
+            "nivelamento",
+            "nivel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trancamento",
+      "name": "Trancamento de Curso",
+      "shortDescription": "Regras, limites, solicitação, consequências e retorno ao curso.",
+      "icon": "pause",
+      "accent": "red",
+      "faqs": [
+        {
+          "id": "o-que-e-trancamento",
+          "question": "O que é o trancamento de curso?",
+          "answer": "É a suspensão temporária da graduação. O estudante mantém o vínculo e a vaga, mas interrompe as atividades acadêmicas por um período determinado, sem frequentar aulas, fazer avaliações ou cursar disciplinas.",
+          "keywords": [
+            "trancar",
+            "suspensao",
+            "vaga"
+          ]
+        },
+        {
+          "id": "quem-pode-trancar",
+          "question": "Quem pode solicitar o trancamento?",
+          "answer": "Em regra, o estudante deve estar regularmente matriculado, ter sido aprovado em pelo menos uma disciplina da UFPR e solicitar dentro dos prazos do calendário acadêmico.",
+          "keywords": [
+            "requisitos",
+            "aprovado",
+            "prazo"
+          ]
+        },
+        {
+          "id": "trancar-primeiro-semestre",
+          "question": "É possível trancar no primeiro semestre?",
+          "answer": "Normalmente não, porque a regra geral apresentada exige aprovação em pelo menos uma disciplina. Situações excepcionais podem ser analisadas pelo colegiado do curso.",
+          "keywords": [
+            "primeiro semestre",
+            "calouro",
+            "excecao"
+          ]
+        },
+        {
+          "id": "quantos-trancamentos",
+          "question": "Quantas vezes é possível trancar?",
+          "answer": "É possível solicitar até três trancamentos ao longo da graduação, de forma consecutiva ou alternada. O primeiro costuma ser mais simples; o segundo e o terceiro podem exigir justificativa, documentos e análise do colegiado.",
+          "attention": "Consulte o regulamento e o calendário acadêmico vigentes antes de fazer o pedido.",
+          "keywords": [
+            "tres",
+            "limite",
+            "colegiado"
+          ]
+        },
+        {
+          "id": "duracao-trancamento",
+          "question": "Quanto tempo pode durar cada trancamento?",
+          "answer": "Cada trancamento pode durar até dois semestres consecutivos, o equivalente a aproximadamente um ano letivo.",
+          "keywords": [
+            "duracao",
+            "dois semestres",
+            "um ano"
+          ]
+        },
+        {
+          "id": "voltar-antes-trancamento",
+          "question": "Posso voltar antes do prazo?",
+          "answer": "Sim. O estudante pode solicitar o destrancamento antes do término do período inicialmente previsto.",
+          "keywords": [
+            "destrancar",
+            "retornar",
+            "voltar"
+          ]
+        },
+        {
+          "id": "abandono-nao-e-trancamento",
+          "question": "Parar de frequentar aulas é o mesmo que trancar?",
+          "answer": "Não. Deixar de fazer matrícula ou simplesmente abandonar as disciplinas sem formalizar o trancamento pode caracterizar abandono de curso e resultar em perda da vaga.",
+          "attention": "O procedimento precisa ser formalizado pelos sistemas e setores acadêmicos.",
+          "keywords": [
+            "abandono",
+            "nao frequentar",
+            "perder vaga"
+          ]
+        },
+        {
+          "id": "como-solicitar-trancamento",
+          "question": "Como solicitar o trancamento?",
+          "answer": "O pedido normalmente é feito no sistema acadêmico da UFPR. O estudante deve acessar o SIGA, selecionar a opção de trancamento, preencher o requerimento, anexar documentos quando necessário e aguardar a análise.",
+          "keywords": [
+            "siga",
+            "pedido",
+            "documentos"
+          ]
+        },
+        {
+          "id": "trancamento-custa",
+          "question": "O trancamento tem custo?",
+          "answer": "Não. A UFPR não cobra taxa para solicitar o trancamento do curso.",
+          "keywords": [
+            "custo",
+            "taxa",
+            "gratis"
+          ]
+        },
+        {
+          "id": "ru-durante-trancamento",
+          "question": "Posso usar o RU durante o trancamento?",
+          "answer": "Normalmente não, pois o acesso está ligado à condição de estudante regularmente matriculado e com vínculo acadêmico ativo.",
+          "keywords": [
+            "ru",
+            "trancado",
+            "acesso"
+          ]
+        },
+        {
+          "id": "estagio-durante-trancamento",
+          "question": "Posso fazer estágio durante o trancamento?",
+          "answer": "Depende. Muitos estágios exigem matrícula ativa e comprovante de vínculo. Por isso, o trancamento pode impedir a continuidade ou o início do estágio.",
+          "keywords": [
+            "estagio",
+            "matricula ativa",
+            "vinculo"
+          ]
+        },
+        {
+          "id": "bolsas-durante-trancamento",
+          "question": "Posso participar de IC, PIBID, bolsas ou mobilidade durante o trancamento?",
+          "answer": "Geralmente não. Esses programas costumam exigir matrícula ativa, frequência regular e vínculo acadêmico vigente.",
+          "keywords": [
+            "pibid",
+            "ic",
+            "bolsa",
+            "mobilidade"
+          ]
+        },
+        {
+          "id": "retorno-pos-trancamento",
+          "question": "O que pode acontecer quando eu retornar?",
+          "answer": "Ao retornar, o estudante pode encontrar alterações na grade curricular, novas disciplinas, mudanças em pré-requisitos e atualizações no Projeto Pedagógico do Curso. Por isso, é recomendável procurar a coordenação após o destrancamento.",
+          "keywords": [
+            "retorno",
+            "grade",
+            "pre-requisito",
+            "coordenacao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troca-de-curso",
+      "name": "Troca de Curso",
+      "shortDescription": "Reopção, novo vestibular, vagas, IRA e aproveitamento de disciplinas.",
+      "icon": "shuffle",
+      "accent": "teal",
+      "faqs": [
+        {
+          "id": "o-que-e-troca-curso",
+          "question": "O que é a troca de curso?",
+          "answer": "É a possibilidade de deixar o curso atual e ingressar em outro curso da UFPR. A mudança não é automática e depende do mecanismo utilizado, das vagas e das regras do edital.",
+          "keywords": [
+            "troca",
+            "reopcao",
+            "mudanca"
+          ]
+        },
+        {
+          "id": "formas-trocar-curso",
+          "question": "Quais são as formas de trocar de curso?",
+          "answer": "As principais possibilidades são reopção interna, novo vestibular e, quando disponível, novo ingresso pelo SISU. A transferência externa é voltada a estudantes de outras instituições. Para quem já está na UFPR, a reopção é o mecanismo interno mais direto.",
+          "keywords": [
+            "reopcao",
+            "vestibular",
+            "sisu",
+            "transferencia"
+          ]
+        },
+        {
+          "id": "quem-pode-reopcao",
+          "question": "Quem pode solicitar reopção?",
+          "answer": "Normalmente, o estudante precisa estar regularmente matriculado, manter vínculo ativo, atender aos requisitos do edital e concorrer a um curso com vagas disponíveis.",
+          "keywords": [
+            "requisitos",
+            "vagas",
+            "edital"
+          ]
+        },
+        {
+          "id": "vaga-garantida-reopcao",
+          "question": "Existe garantia de vaga?",
+          "answer": "Não. A aprovação depende de vagas remanescentes, número de candidatos e critérios de classificação.",
+          "keywords": [
+            "garantia",
+            "vaga",
+            "classificacao"
+          ]
+        },
+        {
+          "id": "como-surgem-vagas",
+          "question": "Como surgem as vagas para reopção?",
+          "answer": "As vagas podem surgir por desistências, evasão acadêmica, transferências e outras formas de liberação de vagas. A UFPR divulga editais para preencher essas oportunidades.",
+          "keywords": [
+            "vagas ociosas",
+            "evasao",
+            "desistencia"
+          ]
+        },
+        {
+          "id": "criterios-reopcao",
+          "question": "O que pode ser analisado na seleção?",
+          "answer": "Dependendo do edital, podem ser considerados o Índice de Rendimento Acadêmico, as disciplinas já cursadas, a compatibilidade entre os cursos e o tempo de curso.",
+          "keywords": [
+            "ira",
+            "disciplinas",
+            "compatibilidade"
+          ]
+        },
+        {
+          "id": "aproveitar-disciplinas",
+          "question": "É possível aproveitar disciplinas já cursadas?",
+          "answer": "Sim. A coordenação do novo curso pode analisar ementa, carga horária e conteúdo. Havendo compatibilidade suficiente, a disciplina pode ser aproveitada.",
+          "keywords": [
+            "equivalencia",
+            "aproveitamento",
+            "ementa",
+            "carga horaria"
+          ]
+        },
+        {
+          "id": "vou-comecar-zero",
+          "question": "Vou começar o novo curso do zero?",
+          "answer": "Nem sempre. Isso depende da quantidade de disciplinas aproveitadas. Alguns estudantes iniciam praticamente no primeiro período; outros conseguem equivalências que permitem avançar mais rapidamente.",
+          "keywords": [
+            "comecar do zero",
+            "periodo",
+            "equivalencia"
+          ]
+        },
+        {
+          "id": "custo-troca-curso",
+          "question": "A troca de curso tem custo?",
+          "answer": "A troca interna normalmente não possui taxa de inscrição.",
+          "attention": "Confira as condições e os prazos no edital vigente.",
+          "keywords": [
+            "taxa",
+            "custo",
+            "gratuito"
+          ]
+        },
+        {
+          "id": "perde-vaga-atual",
+          "question": "Perco minha vaga atual ao me inscrever?",
+          "answer": "Não. A vaga atual só é perdida quando o estudante é aprovado e efetiva a mudança. Enquanto aguarda o resultado, ele permanece matriculado no curso de origem.",
+          "keywords": [
+            "vaga atual",
+            "resultado",
+            "continuar estudando"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "siepe",
+      "name": "SIEPE",
+      "shortDescription": "Participação, apresentação de trabalhos, certificados e currículo.",
+      "icon": "presentation",
+      "accent": "orange",
+      "faqs": [
+        {
+          "id": "o-que-e-siepe",
+          "question": "O que é a SIEPE?",
+          "answer": "A SIEPE é a Semana Integrada de Ensino, Pesquisa e Extensão da UFPR. É um evento acadêmico em que estudantes, professores, pesquisadores e participantes de programas apresentam trabalhos desenvolvidos na universidade.",
+          "keywords": [
+            "siepe",
+            "evento",
+            "ensino",
+            "pesquisa",
+            "extensao"
+          ]
+        },
+        {
+          "id": "quem-apresenta-siepe",
+          "question": "Quem pode apresentar trabalhos?",
+          "answer": "Podem apresentar trabalhos participantes de Iniciação Científica, extensão, monitoria, PIBID, PET, Residência Pedagógica e outros programas institucionais.",
+          "keywords": [
+            "apresentador",
+            "ic",
+            "pibid",
+            "pet",
+            "monitoria"
+          ]
+        },
+        {
+          "id": "quem-pode-assistir-siepe",
+          "question": "Qualquer estudante pode participar como ouvinte?",
+          "answer": "Sim. Qualquer estudante da UFPR pode participar das atividades como ouvinte, e muitas ações são abertas à comunidade acadêmica.",
+          "keywords": [
+            "ouvinte",
+            "assistir",
+            "participar"
+          ]
+        },
+        {
+          "id": "siepe-custa",
+          "question": "A participação é paga?",
+          "answer": "Não. A participação normalmente é gratuita para estudantes da UFPR.",
+          "keywords": [
+            "gratuito",
+            "taxa",
+            "pagar"
+          ]
+        },
+        {
+          "id": "certificado-siepe",
+          "question": "A SIEPE dá certificado?",
+          "answer": "Sim. Dependendo da modalidade, o estudante pode receber certificado como apresentador, ouvinte, organizador ou avaliador.",
+          "keywords": [
+            "certificado",
+            "apresentador",
+            "ouvinte"
+          ]
+        },
+        {
+          "id": "como-funciona-apresentacao",
+          "question": "Como funciona a apresentação?",
+          "answer": "O estudante prepara e submete um resumo dentro do prazo. Após aprovação, o trabalho pode ser apresentado em comunicação oral, pôster, formato virtual ou sessão temática, conforme a edição do evento.",
+          "keywords": [
+            "resumo",
+            "poster",
+            "oral",
+            "submissao"
+          ]
+        },
+        {
+          "id": "o-que-e-resumo-siepe",
+          "question": "O que deve aparecer no resumo?",
+          "answer": "O resumo deve apresentar tema, objetivos, metodologia, resultados e conclusões. O orientador normalmente auxilia na elaboração do texto e na preparação da apresentação.",
+          "keywords": [
+            "objetivo",
+            "metodologia",
+            "resultado",
+            "conclusao"
+          ]
+        },
+        {
+          "id": "siepe-lattes-horas",
+          "question": "A SIEPE pode ser registrada no Lattes e contar horas?",
+          "answer": "Sim. É possível registrar a apresentação de trabalho, o resumo publicado, a participação no evento e os certificados. Em muitos cursos, a participação também pode contar como atividade formativa, conforme as regras do curso.",
+          "keywords": [
+            "lattes",
+            "horas",
+            "atividade formativa"
+          ]
+        },
+        {
+          "id": "avaliacao-siepe",
+          "question": "O que os avaliadores observam?",
+          "answer": "Normalmente são observados clareza da exposição, domínio do tema, organização das ideias, qualidade do trabalho e capacidade de responder perguntas.",
+          "keywords": [
+            "avaliacao",
+            "clareza",
+            "dominio",
+            "perguntas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "permanencia-estudantil",
+      "name": "Bolsas e Permanência",
+      "shortDescription": "Auxílios, avaliação socioeconômica, documentos, renovação e cancelamento.",
+      "icon": "heart",
+      "accent": "red",
+      "faqs": [
+        {
+          "id": "o-que-sao-bolsas-permanencia",
+          "question": "O que são as bolsas de permanência?",
+          "answer": "São benefícios destinados a estudantes em vulnerabilidade socioeconômica, com o objetivo de reduzir a evasão e apoiar a continuidade da graduação.",
+          "keywords": [
+            "permanencia",
+            "vulnerabilidade",
+            "auxilio"
+          ]
+        },
+        {
+          "id": "quem-pode-bolsa-permanencia",
+          "question": "Quem pode solicitar?",
+          "answer": "Podem solicitar estudantes regularmente matriculados em cursos presenciais, com matrícula ativa, que comprovem vulnerabilidade socioeconômica e atendam ao edital.",
+          "attention": "Estar matriculado não garante o benefício automaticamente.",
+          "keywords": [
+            "quem pode",
+            "matricula ativa",
+            "baixa renda"
+          ]
+        },
+        {
+          "id": "selecao-socioeconomica",
+          "question": "Como é feita a seleção socioeconômica?",
+          "answer": "A universidade pode analisar renda familiar, composição familiar, moradia, aluguel, transporte, condições de saúde e outras situações que afetem a permanência do estudante.",
+          "keywords": [
+            "renda",
+            "familia",
+            "moradia",
+            "transporte",
+            "saude"
+          ]
+        },
+        {
+          "id": "documentos-permanencia",
+          "question": "Quais documentos podem ser solicitados?",
+          "answer": "Podem ser solicitados documento de identidade, CPF, comprovante de matrícula, comprovantes de renda da família, declaração de Imposto de Renda quando aplicável, Carteira de Trabalho, comprovante de residência, contrato de aluguel, extratos bancários e outros documentos previstos no edital.",
+          "keywords": [
+            "documentos",
+            "cpf",
+            "renda",
+            "extrato",
+            "aluguel"
+          ]
+        },
+        {
+          "id": "tipos-auxilio",
+          "question": "Quais benefícios podem ser oferecidos?",
+          "answer": "Os benefícios podem incluir auxílio permanência, alimentação, moradia, auxílio emergencial e apoio para participação em eventos acadêmicos. Cada modalidade possui finalidade e critérios próprios.",
+          "keywords": [
+            "moradia",
+            "alimentacao",
+            "emergencial",
+            "evento"
+          ]
+        },
+        {
+          "id": "auxilio-eventos",
+          "question": "O auxílio para eventos pode cobrir quais despesas?",
+          "answer": "O auxílio pode contribuir com passagens, hospedagem, alimentação e taxa de inscrição para apresentação de trabalhos em congressos, seminários e outros eventos científicos.",
+          "keywords": [
+            "congresso",
+            "passagem",
+            "hospedagem",
+            "inscricao"
+          ]
+        },
+        {
+          "id": "beneficio-permanente",
+          "question": "O benefício é permanente?",
+          "answer": "Não. O benefício pode precisar de renovação, atualização de documentos e comprovação de que o estudante continua atendendo aos requisitos.",
+          "keywords": [
+            "renovacao",
+            "atualizacao",
+            "documentos"
+          ]
+        },
+        {
+          "id": "perder-bolsa",
+          "question": "Em quais situações o benefício pode ser cancelado?",
+          "answer": "O benefício pode ser cancelado por descumprimento do edital, trancamento do curso, perda de vínculo, apresentação de informações falsas, falta de documentos ou ausência de atualização cadastral quando exigida.",
+          "keywords": [
+            "cancelamento",
+            "fraude",
+            "trancamento",
+            "vinculo"
+          ]
+        },
+        {
+          "id": "como-solicitar-auxilio",
+          "question": "Como solicitar um auxílio?",
+          "answer": "O processo geral é acompanhar o edital, ler as regras, preencher a inscrição no sistema indicado, enviar a documentação, aguardar a análise socioeconômica e consultar o resultado.",
+          "keywords": [
+            "edital",
+            "inscricao",
+            "resultado"
+          ]
+        },
+        {
+          "id": "trabalhar-estagiar-com-bolsa",
+          "question": "Quem recebe auxílio pode trabalhar ou estagiar?",
+          "answer": "Pode ser possível trabalhar ou estagiar enquanto recebe auxílio, mas a renda e as regras de acúmulo variam conforme o edital. Uma mudança de renda pode exigir nova avaliação socioeconômica.",
+          "keywords": [
+            "trabalho",
+            "estagio",
+            "acumulo",
+            "renda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estagios",
+      "name": "Estágios",
+      "shortDescription": "Estágio obrigatório e não obrigatório, documentos, jornada e direitos.",
+      "icon": "briefcase",
+      "accent": "yellow",
+      "faqs": [
+        {
+          "id": "o-que-e-estagio-obrigatorio",
+          "question": "O que é estágio obrigatório?",
+          "answer": "É uma atividade prevista na matriz curricular e necessária para concluir a graduação. Seu objetivo é relacionar teoria e prática e desenvolver competências profissionais em ambiente real de trabalho.",
+          "keywords": [
+            "obrigatorio",
+            "matriz",
+            "formatura"
+          ]
+        },
+        {
+          "id": "quem-deve-estagio-obrigatorio",
+          "question": "Quem precisa realizar o estágio obrigatório?",
+          "answer": "Todos os estudantes cujo curso possua estágio previsto na matriz curricular, desde que estejam matriculados e cumpram os pré-requisitos do curso.",
+          "keywords": [
+            "quem deve",
+            "pre-requisito",
+            "matricula"
+          ]
+        },
+        {
+          "id": "estagio-obrigatorio-remunerado",
+          "question": "O estágio obrigatório precisa ser remunerado?",
+          "answer": "Na maioria dos casos, não. A legislação não obriga a instituição concedente a pagar bolsa ou auxílio no estágio obrigatório, embora algumas instituições ofereçam esses benefícios voluntariamente.",
+          "keywords": [
+            "remuneracao",
+            "bolsa",
+            "obrigatorio"
+          ]
+        },
+        {
+          "id": "vinculo-empregaticio-estagio",
+          "question": "O estágio gera vínculo empregatício?",
+          "answer": "Não, desde que sejam cumpridas as exigências legais e acadêmicas. O estágio é uma atividade supervisionada de aprendizagem.",
+          "keywords": [
+            "clt",
+            "carteira",
+            "vinculo"
+          ]
+        },
+        {
+          "id": "escolher-local-estagio",
+          "question": "Posso escolher onde fazer o estágio obrigatório?",
+          "answer": "Depende das regras do curso. Algumas coordenações oferecem campos conveniados; em outros casos, o estudante pode indicar uma instituição, sujeita à aprovação.",
+          "keywords": [
+            "local",
+            "convenio",
+            "escola"
+          ]
+        },
+        {
+          "id": "orientador-supervisor",
+          "question": "Quem acompanha o estágio?",
+          "answer": "O estágio é acompanhado por um professor orientador da UFPR e por um supervisor na instituição concedente. O professor acompanha a dimensão acadêmica, enquanto o supervisor orienta as atividades no local.",
+          "keywords": [
+            "orientador",
+            "supervisor",
+            "acompanhamento"
+          ]
+        },
+        {
+          "id": "documentos-estagio-obrigatorio",
+          "question": "Quais documentos podem ser exigidos no estágio obrigatório?",
+          "answer": "Podem ser solicitados Termo de Compromisso de Estágio, plano de atividades, seguro contra acidentes pessoais, declaração de matrícula, relatórios, ficha de frequência, avaliação do supervisor e relatório final.",
+          "keywords": [
+            "tce",
+            "plano",
+            "seguro",
+            "relatorio",
+            "frequencia"
+          ]
+        },
+        {
+          "id": "o-que-e-estagio-nao-obrigatorio",
+          "question": "O que é estágio remunerado ou não obrigatório?",
+          "answer": "É uma atividade opcional realizada durante a graduação para complementar a formação e desenvolver experiência profissional. Não substitui as exigências curriculares obrigatórias do curso.",
+          "keywords": [
+            "remunerado",
+            "nao obrigatorio",
+            "opcional"
+          ]
+        },
+        {
+          "id": "quem-pode-estagio-remunerado",
+          "question": "Quem pode fazer estágio remunerado?",
+          "answer": "Estudantes com matrícula ativa, frequência regular e atendimento aos requisitos do curso e da empresa concedente. Cada curso pode estabelecer critérios adicionais.",
+          "keywords": [
+            "matricula ativa",
+            "empresa",
+            "requisitos"
+          ]
+        },
+        {
+          "id": "direitos-estagio-remunerado",
+          "question": "Quais benefícios são obrigatórios no estágio não obrigatório?",
+          "answer": "No estágio não obrigatório, a empresa ou instituição concedente deve oferecer bolsa-auxílio e auxílio-transporte. Também podem existir benefícios adicionais, como vale-alimentação, plano de saúde ou cursos internos.",
+          "keywords": [
+            "bolsa auxilio",
+            "transporte",
+            "beneficios"
+          ]
+        },
+        {
+          "id": "contrato-estagio",
+          "question": "O estágio precisa de contrato?",
+          "answer": "Sim. Deve ser assinado o Termo de Compromisso de Estágio entre estudante, instituição concedente e UFPR, com informações como local, carga horária, atividades, duração, bolsa e responsáveis.",
+          "keywords": [
+            "contrato",
+            "tce",
+            "assinatura"
+          ]
+        },
+        {
+          "id": "seguro-estagio",
+          "question": "O estagiário precisa de seguro?",
+          "answer": "Sim. Todo estagiário deve estar coberto por seguro contra acidentes pessoais durante o período do estágio.",
+          "keywords": [
+            "seguro",
+            "acidente"
+          ]
+        },
+        {
+          "id": "carga-horaria-estagio",
+          "question": "Qual é a carga horária máxima indicada?",
+          "answer": "Para estudantes do ensino superior, a carga horária indicada é de até seis horas por dia e trinta horas semanais.",
+          "attention": "A jornada deve respeitar a Lei do Estágio, as regras do curso e o Termo de Compromisso.",
+          "keywords": [
+            "6 horas",
+            "30 horas",
+            "jornada"
+          ]
+        },
+        {
+          "id": "duracao-recesso-estagio",
+          "question": "Quanto tempo pode durar e há direito a recesso?",
+          "answer": "O estágio na mesma empresa pode durar até dois anos, salvo a exceção indicada para estagiários com deficiência. Após 12 meses, há direito a 30 dias de recesso; em períodos menores, o recesso é proporcional.",
+          "keywords": [
+            "dois anos",
+            "ferias",
+            "recesso",
+            "30 dias"
+          ]
+        },
+        {
+          "id": "onde-encontrar-estagio",
+          "question": "Onde procurar vagas de estágio?",
+          "answer": "As vagas podem ser encontradas na coordenação do curso, em canais institucionais, empresas conveniadas, plataformas como CIEE, IEL e Nube, além de LinkedIn e sites de recrutamento.",
+          "keywords": [
+            "vaga",
+            "ciee",
+            "iel",
+            "nube",
+            "linkedin"
+          ]
+        },
+        {
+          "id": "estagio-fora-area",
+          "question": "Posso fazer estágio fora da minha área?",
+          "answer": "Em regra, não. As atividades devem ter relação com a formação do estudante e com os objetivos acadêmicos do estágio.",
+          "keywords": [
+            "fora da area",
+            "compatibilidade",
+            "curso"
+          ]
+        },
+        {
+          "id": "acumulo-bolsa-estagio",
+          "question": "Posso fazer estágio e receber bolsa da universidade?",
+          "answer": "Depende das regras do programa ou edital. É necessário verificar se o acúmulo é permitido em bolsas como PIBIC, PIBID ou assistência estudantil.",
+          "keywords": [
+            "acumulo",
+            "pibic",
+            "pibid",
+            "bolsa"
+          ]
+        },
+        {
+          "id": "estagio-primeiro-periodo",
+          "question": "Posso estagiar desde o primeiro período?",
+          "answer": "Depende. Algumas empresas aceitam estudantes no início do curso, enquanto outras vagas e cursos exigem determinada fase ou pré-requisitos.",
+          "keywords": [
+            "primeiro periodo",
+            "calouro",
+            "pre-requisito"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curriculo-lattes",
+      "name": "Currículo Lattes",
+      "shortDescription": "Cadastro, atualização e registro da trajetória acadêmica e científica.",
+      "icon": "file",
+      "accent": "purple",
+      "faqs": [
+        {
+          "id": "o-que-e-lattes",
+          "question": "O que é o Currículo Lattes?",
+          "answer": "É a principal plataforma brasileira de registro da trajetória acadêmica, científica e profissional de estudantes, professores e pesquisadores, mantida pelo CNPq.",
+          "keywords": [
+            "lattes",
+            "cnpq",
+            "curriculo"
+          ]
+        },
+        {
+          "id": "para-que-serve-lattes",
+          "question": "Para que serve o Lattes?",
+          "answer": "É usado em processos seletivos de bolsas, Iniciação Científica, extensão, PIBID, Residência Pedagógica, pós-graduação, editais científicos e outras oportunidades acadêmicas.",
+          "keywords": [
+            "bolsa",
+            "mestrado",
+            "pibid",
+            "edital"
+          ]
+        },
+        {
+          "id": "quem-deve-fazer-lattes",
+          "question": "Quem deve criar um Lattes?",
+          "answer": "Qualquer pessoa pode criar, mas ele é especialmente recomendado para estudantes de graduação, bolsistas, participantes de projetos, monitores, professores, pesquisadores e pós-graduandos.",
+          "keywords": [
+            "quem deve",
+            "graduando",
+            "pesquisador"
+          ]
+        },
+        {
+          "id": "quando-criar-lattes",
+          "question": "Quando devo criar o currículo?",
+          "answer": "O ideal é criar o currículo no início da graduação e atualizá-lo ao longo do tempo, mesmo que ainda existam poucas atividades registradas.",
+          "keywords": [
+            "inicio",
+            "calouro",
+            "atualizar"
+          ]
+        },
+        {
+          "id": "lattes-gratuito",
+          "question": "O cadastro é gratuito?",
+          "answer": "Sim. A criação e a manutenção do Currículo Lattes são gratuitas.",
+          "keywords": [
+            "gratis",
+            "gratuito",
+            "cadastro"
+          ]
+        },
+        {
+          "id": "como-criar-lattes",
+          "question": "Como criar um Currículo Lattes?",
+          "answer": "O processo geral envolve acessar a Plataforma Lattes, criar cadastro com CPF e e-mail, preencher dados pessoais e acadêmicos, inserir experiências e atividades e enviar o currículo para validação.",
+          "keywords": [
+            "como criar",
+            "cpf",
+            "email",
+            "validacao"
+          ]
+        },
+        {
+          "id": "o-que-colocar-lattes",
+          "question": "O que pode ser registrado?",
+          "answer": "Formação acadêmica e complementar, idiomas, atuação profissional, projetos de pesquisa, extensão e ensino, publicações, eventos, apresentações, produção técnica, materiais didáticos, prêmios e títulos.",
+          "keywords": [
+            "projeto",
+            "evento",
+            "publicacao",
+            "curso",
+            "premio"
+          ]
+        },
+        {
+          "id": "atualizar-lattes",
+          "question": "Quando atualizar o Lattes?",
+          "answer": "Sempre que houver uma nova atividade relevante, como participação na SIEPE, apresentação de trabalho, entrada em projeto, estágio, publicação ou conclusão de curso.",
+          "keywords": [
+            "atualizacao",
+            "siepe",
+            "artigo",
+            "estagio"
+          ]
+        },
+        {
+          "id": "o-que-nao-colocar-lattes",
+          "question": "O que não devo colocar?",
+          "answer": "Não devem ser inseridas informações falsas, experiências inexistentes, cursos sem indicação correta da situação, atividades sem comprovação ou certificados de origem duvidosa.",
+          "keywords": [
+            "falso",
+            "comprovacao",
+            "certificado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bibliotecas",
+      "name": "Bibliotecas da UFPR",
+      "shortDescription": "Consulta, empréstimos, renovação, atrasos e acesso digital.",
+      "icon": "book",
+      "accent": "teal",
+      "faqs": [
+        {
+          "id": "quem-pode-usar-biblioteca",
+          "question": "Quem pode usar as bibliotecas?",
+          "answer": "Qualquer pessoa pode consultar os materiais dentro da biblioteca. O empréstimo é destinado a pessoas com vínculo acadêmico válido com a UFPR.",
+          "keywords": [
+            "biblioteca",
+            "consulta",
+            "publico"
+          ]
+        },
+        {
+          "id": "quem-pode-emprestar-livro",
+          "question": "Quem pode pegar livros emprestados?",
+          "answer": "Podem pegar livros emprestados estudantes de graduação e pós-graduação, professores, técnicos e intercambistas com vínculo acadêmico válido. Público externo, ex-alunos e terceirizados sem vínculo podem consultar materiais no local, mas não realizam empréstimos.",
+          "keywords": [
+            "emprestimo",
+            "livro",
+            "vinculo"
+          ]
+        },
+        {
+          "id": "cadastro-biblioteca",
+          "question": "Como funciona o cadastro?",
+          "answer": "Normalmente, o estudante já fica vinculado ao sistema da biblioteca por sua matrícula institucional.",
+          "keywords": [
+            "cadastro",
+            "matricula",
+            "sistema"
+          ]
+        },
+        {
+          "id": "renovar-livro",
+          "question": "Como renovar um empréstimo?",
+          "answer": "A renovação pode ser feita online, entrando no sistema da biblioteca com CPF e senha cadastrada, antes do vencimento.",
+          "keywords": [
+            "renovacao",
+            "online",
+            "cpf",
+            "senha"
+          ]
+        },
+        {
+          "id": "quantas-renovacoes",
+          "question": "Quantas vezes posso renovar?",
+          "answer": "É possível renovar até cinco vezes, desde que o empréstimo não esteja atrasado e o livro não tenha sido reservado por outra pessoa.",
+          "attention": "Consulte a regra atual no sistema de bibliotecas.",
+          "keywords": [
+            "cinco",
+            "reserva",
+            "atraso"
+          ]
+        },
+        {
+          "id": "multa-atraso",
+          "question": "Há multa por atraso?",
+          "answer": "O atraso comum não gera multa em dinheiro, mas suspensão de empréstimos: um dia de suspensão para cada dia de atraso por item.",
+          "keywords": [
+            "multa",
+            "suspensao",
+            "atraso"
+          ]
+        },
+        {
+          "id": "perdeu-livro",
+          "question": "O que acontece se eu perder um livro?",
+          "answer": "É necessário repor a obra. Fazer boletim de ocorrência não elimina a obrigação de reposição.",
+          "keywords": [
+            "perda",
+            "repor",
+            "bo"
+          ]
+        },
+        {
+          "id": "biblioteca-digital",
+          "question": "Quais recursos digitais são oferecidos?",
+          "answer": "A biblioteca digital reúne e-books, teses, dissertações, periódicos científicos e o Repositório Digital da UFPR. Os estudantes também podem acessar o Portal de Periódicos CAPES, SciELO, Google Acadêmico e bases assinadas pela universidade.",
+          "keywords": [
+            "ebook",
+            "capes",
+            "scielo",
+            "repositorio",
+            "periodico"
+          ]
+        }
+      ]
+    }
+  ]
+}
